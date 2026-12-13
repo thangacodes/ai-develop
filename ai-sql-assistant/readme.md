@@ -1,13 +1,14 @@
 ```
 A Python application that uses Streamlit, OpenAI, and a SQLite database to provide a web interface for AI-assisted SQL workflows.
 
-Technology Stack:
+# Technology Stack:
+
 Component	Purpose
-Python	Application runtime
-Streamlit	Interactive web interface
-OpenAI	AI integration
-SQLite	Local database
-python-dotenv	Load environment variables from a .env file
+* Python Application runtime
+* Streamlit	Interactive web interface
+* OpenAI	AI integration
+* SQLite	Local database
+* python-dotenv	Load environment variables from a .env file
 
 Prerequisites
 - Python 3 with pip and venv available.
